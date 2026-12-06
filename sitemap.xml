@@ -4,8 +4,15 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://ediflick.com/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <image:image><image:loc>https://ediflick.com/og-image.jpg</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://ediflick.com/work/showreel.jpg</video:thumbnail_loc>
+      <video:title>Ediflick showreel</video:title>
+      <video:description>A short showreel of podcast and reel edits by Ediflick.</video:description>
+      <video:content_loc>https://ediflick.com/work/showreel.mp4</video:content_loc>
+      <video:duration>29</video:duration>
+    </video:video>
     <video:video>
       <video:thumbnail_loc>https://ediflick.com/work/toj-44-teaser.jpg</video:thumbnail_loc>
       <video:title>The Ownership Journey, episode 44 teaser</video:title>
