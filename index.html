@@ -173,10 +173,12 @@ header.top{border-bottom:1px solid var(--line)}
 
 /* Proof strip */
 .proof{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.proof-in{padding-top:40px;padding-bottom:40px;display:flex;flex-wrap:wrap;align-items:center;gap:24px 56px}
-.proof-label{flex:0 1 200px;display:flex;flex-direction:column;gap:6px}
-.names{flex:1 1 640px;min-width:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 40px;color:var(--muted)}
-.names li{display:flex;align-items:center;min-height:48px}
+.proof-in{padding-top:48px;padding-bottom:48px;display:flex;flex-direction:column;gap:32px}
+.proof-label{display:flex;flex-direction:column;gap:6px}
+.logos{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:36px 0}
+.logos li{flex:0 0 16.666%;display:flex;align-items:center;justify-content:center;padding:0 12px;min-height:56px}
+.logos img{display:block;max-width:100%;height:auto;opacity:.62}
+.logos li:hover img{opacity:.9}
 
 /* Work */
 .stack{display:flex;flex-direction:column;gap:48px}
@@ -289,6 +291,7 @@ details p{padding:0 56px 24px 0;font-size:16px;line-height:26px;color:var(--mute
   .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:900px){
+  .logos li{flex-basis:25%}
   .ba,.thumbs{grid-template-columns:minmax(0,1fr)}
   .reels{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
   .addons{grid-template-columns:minmax(0,1fr)}
@@ -307,8 +310,10 @@ details p{padding:0 56px 24px 0;font-size:16px;line-height:26px;color:var(--mute
   .cta-row .btn{width:100%;justify-content:center}
   .reel-panel{padding:12px;gap:14px}
   .pbtn{width:60px;height:60px}
-  .proof-in{padding-top:32px;padding-bottom:32px;gap:16px}
-  .names{justify-content:flex-start;gap:4px 28px}
+  .proof-in{padding-top:40px;padding-bottom:40px;gap:24px}
+  .logos{gap:28px 0}
+  .logos li{flex-basis:33.333%;padding:0 8px}
+  .logos img{transform:scale(.85)}
   .feature{padding:16px}
   .t-main{padding:28px 24px}
   .t-card{padding:24px}
@@ -395,14 +400,20 @@ details p{padding:0 56px 24px 0;font-size:16px;line-height:26px;color:var(--mute
   <div class="wrap proof-in">
     <div class="proof-label">
       <p class="eyebrow">Trusted by</p>
-      <p class="small">Shows and brands we edit for</p>
+      <p class="small">Shows and brands we've edited for</p>
     </div>
-    <ul class="names">
-      <li><span style="font-family:var(--serif);font-size:26px;line-height:1">The Ownership Journey</span></li>
-      <li><span style="font-size:19px;font-weight:600;letter-spacing:-.02em">Curvo AI</span></li>
-      <li><span style="font-size:14px;font-weight:600;letter-spacing:.2em">IOLAS CAPITAL</span></li>
-      <li><span style="font-family:var(--serif);font-style:italic;font-size:26px;line-height:1">SRG Strategies</span></li>
-      <li><span style="font-size:18px;font-weight:600;letter-spacing:-.01em">Search Matrix AI</span></li>
+    <ul class="logos">
+      <li><img src="clients/physics-wallah.svg" alt="Physics Wallah" width="95" height="32" loading="lazy" decoding="async"></li>
+      <li><img src="clients/curvo-ai.svg" alt="Curvo AI" width="142" height="24" loading="lazy" decoding="async"></li>
+      <li><img src="clients/ownership-journey.svg" alt="The Ownership Journey" width="82" height="37" loading="lazy" decoding="async"></li>
+      <li><img src="clients/srg-strategy.svg" alt="SRG Strategy" width="90" height="33" loading="lazy" decoding="async"></li>
+      <li><img src="clients/boxwood-advisory.svg" alt="Boxwood Advisory" width="114" height="26" loading="lazy" decoding="async"></li>
+      <li><img src="clients/iolas-capital.svg" alt="IOLAS Capital" width="83" height="36" loading="lazy" decoding="async"></li>
+      <li><img src="clients/lemon.svg" alt="Lemon" width="125" height="24" loading="lazy" decoding="async"></li>
+      <li><img src="clients/groww.svg" alt="Groww" width="104" height="29" loading="lazy" decoding="async"></li>
+      <li><img src="clients/zarkini.svg" alt="Zarkini" width="122" height="25" loading="lazy" decoding="async"></li>
+      <li><img src="clients/clousor.svg" alt="Clousor" width="109" height="28" loading="lazy" decoding="async"></li>
+      <li><img src="clients/refugee-hustle.svg" alt="Refugee Hustle" width="50" height="52" loading="lazy" decoding="async"></li>
     </ul>
   </div>
 </section>
