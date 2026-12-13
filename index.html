@@ -79,7 +79,7 @@
    "areaServed": "Worldwide",
    "audience": {"@type": "Audience", "audienceType": "Consultants, creators and agency owners"}
   },
-  {"@type": "VideoObject", "name": "Ediflick showreel", "description": "A short showreel of podcast and reel edits by Ediflick.", "thumbnailUrl": "https://ediflick.com/work/showreel.jpg", "contentUrl": "https://ediflick.com/work/showreel.mp4", "uploadDate": "2026-12-06", "duration": "PT29S", "publisher": {"@id": "https://ediflick.com/#org"}},
+  {"@type": "VideoObject", "name": "Ediflick showreel", "description": "A short showreel of podcast, YouTube and reel edits by Ediflick.", "thumbnailUrl": "https://ediflick.com/work/showreel-2.jpg", "contentUrl": "https://ediflick.com/work/showreel-2.mp4", "uploadDate": "2026-12-13", "duration": "PT42S", "publisher": {"@id": "https://ediflick.com/#org"}},
   {"@type": "VideoObject", "name": "Podcast teaser, before and after", "description": "Podcast teaser edited by Ediflick, shown with its raw footage.", "thumbnailUrl": "https://ediflick.com/work/podcast-46-teaser.jpg", "contentUrl": "https://ediflick.com/work/podcast-46-teaser.mp4", "uploadDate": "2026-12-13", "duration": "PT32S", "publisher": {"@id": "https://ediflick.com/#org"}},
   {"@type": "VideoObject", "name": "Motion graphics reel", "description": "Vertical talking-head reel with animated graphics, edited by Ediflick.", "thumbnailUrl": "https://ediflick.com/work/motion-reel-18.jpg", "contentUrl": "https://ediflick.com/work/motion-reel-18.mp4", "uploadDate": "2026-12-13", "duration": "PT44S"},
   {"@type": "VideoObject", "name": "Founder reel", "description": "Vertical founder reel with bold captions, edited by Ediflick.", "thumbnailUrl": "https://ediflick.com/work/business-reel-06.jpg", "contentUrl": "https://ediflick.com/work/business-reel-06.mp4", "uploadDate": "2026-12-13", "duration": "PT57S", "publisher": {"@id": "https://ediflick.com/#org"}},
@@ -177,8 +177,7 @@ header.top{border-bottom:1px solid var(--line)}
 .proof-label{display:flex;flex-direction:column;gap:6px}
 .logos{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:36px 0}
 .logos li{flex:0 0 16.666%;display:flex;align-items:center;justify-content:center;padding:0 12px;min-height:56px}
-.logos img{display:block;max-width:100%;height:auto;opacity:.62}
-.logos li:hover img{opacity:.9}
+.logos img{display:block;max-width:100%;height:auto}
 
 /* Work */
 .stack{display:flex;flex-direction:column;gap:48px}
@@ -378,7 +377,7 @@ details p{padding:0 56px 24px 0;font-size:16px;line-height:26px;color:var(--mute
 
     <div class="reel-panel">
       <div class="reel">
-        <video id="showreel" src="work/showreel.mp4" poster="work/showreel.jpg" width="1280" height="720" preload="none" playsinline aria-label="Ediflick showreel"></video>
+        <video id="showreel" src="work/showreel-2.mp4" poster="work/showreel-2.jpg" width="1280" height="720" preload="none" playsinline aria-label="Ediflick showreel"></video>
         <button class="reel-play" id="reel-play" type="button" aria-label="Play showreel">
           <span class="pbtn"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="#0f2a21"/></svg></span>
           <span class="reel-label">Showreel</span>
@@ -530,8 +529,8 @@ details p{padding:0 56px 24px 0;font-size:16px;line-height:26px;color:var(--mute
     <div class="col-l">
       <div class="head">
         <p class="eyebrow">How it works</p>
-        <h2 class="h2" id="process-title">Clear steps, <em>no guesswork.</em></h2>
-        <p class="lead" style="max-width:480px">Here's what happens after you book a call, from the first chat to your first edit.</p>
+        <h2 class="h2" id="process-title">Three steps, <em>no guesswork.</em></h2>
+        <p class="lead" style="max-width:480px">Three simple steps from your first call to your first edit.</p>
       </div>
       <div class="portal" role="img" aria-label="Example of the Ediflick client portal with projects, their status and a chat">
         <div style="display:flex;align-items:center;justify-content:space-between;gap:12px"><b style="font-size:15px;font-weight:600">Your projects</b><span style="font-size:13px;color:#5b5b57">Client portal</span></div>
@@ -547,11 +546,9 @@ details p{padding:0 56px 24px 0;font-size:16px;line-height:26px;color:var(--mute
       </div>
     </div>
     <ol class="col-r steps">
-      <li><div class="rail"><span class="n">1</span><i></i></div><div class="st-b"><h3>Book a call</h3><p>Pick a time that suits you and tell us a little about your content when you book.</p></div></li>
-      <li><div class="rail"><span class="n">2</span><i></i></div><div class="st-b"><h3>Meet with us</h3><p>We get on a call to understand your goals, what you record and how often you want to post.</p></div></li>
-      <li><div class="rail"><span class="n">3</span><i></i></div><div class="st-b"><h3>Get a package made for you</h3><p>We build a package around your needs, so you only pay for what you use. We start as soon as the first payment is in.</p></div></li>
-      <li><div class="rail"><span class="n">4</span><i></i></div><div class="st-b"><h3>Join your client portal</h3><p>We set you up on a shared portal where you can track every project and chat with us in one place.</p></div></li>
-      <li><div class="rail"><span class="n">5</span><i></i></div><div class="st-b"><h3>Record, review, publish</h3><p>You send the footage. We send back edits to review, make your changes and deliver files ready to post.</p></div></li>
+      <li><div class="rail"><span class="n">1</span><i></i></div><div class="st-b"><h3>Book a call</h3><p>Pick a time that suits you. We talk through what you record, how often you post and what you need.</p></div></li>
+      <li><div class="rail"><span class="n">2</span><i></i></div><div class="st-b"><h3>Agree the terms</h3><p>We send a package with pricing, turnaround and revisions. Once you sign off, we're ready to start.</p></div></li>
+      <li><div class="rail"><span class="n">3</span><i></i></div><div class="st-b"><h3>Get your edits</h3><p>Send your footage. We edit, you review in your portal, and you get files ready to post.</p></div></li>
     </ol>
   </div>
 </section>
