@@ -256,8 +256,8 @@ summary::-webkit-details-marker{display:none}
 details[open] .pm-v{display:none}
 details p{padding:0 56px 24px 0;font-size:16px;line-height:26px;color:var(--muted)}
 
-/* Enquiry */
-.enq-l{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:40px}
+/* Book a call */
+.enq-l{flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:40px}
 .enq-h{font-family:var(--serif);font-weight:400;font-size:clamp(40px,4.6vw,56px);line-height:1;color:var(--paper)}
 .enq-h em{font-style:italic;color:var(--light)}
 .checks{display:flex;flex-direction:column;gap:20px}
@@ -265,42 +265,11 @@ details p{padding:0 56px 24px 0;font-size:16px;line-height:26px;color:var(--mute
 .checks svg{flex:0 0 20px;margin-top:2px}
 .mail{padding-top:24px;border-top:1px solid var(--line-d);font-size:15px;line-height:24px;color:var(--muted-d)}
 .mail a{color:var(--light);font-weight:500}
-.card{flex:1.4 1 560px;min-width:0;background:#fff;border-radius:8px;padding:32px;color:var(--ink)}
-form{display:flex;flex-direction:column;gap:22px}
-.f2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.fld{display:flex;flex-direction:column;gap:6px}
-.lbl,legend{font-size:15px;font-weight:500;padding:0}
-legend{margin-bottom:10px}
-fieldset{padding:0;border:0;min-width:0}
-.in{width:100%;height:48px;padding:0 14px;border:1px solid var(--field);border-radius:8px;background:var(--paper);font-family:inherit;font-size:16px;color:var(--ink)}
-textarea.in{height:auto;padding:12px 14px;line-height:24px;resize:vertical}
-.in::placeholder{color:#6b6b66}
-.in:focus{outline:2px solid var(--forest);outline-offset:1px;border-color:var(--forest)}
-.invalid .in{border-color:#b3261e}
-.err{font-size:14px;line-height:20px;color:#b3261e}
-.err[hidden]{display:none}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{position:relative;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;border:1px solid var(--field);border-radius:999px;background:#fff;color:var(--ink);font-size:15px;font-weight:500;cursor:pointer;user-select:none}
-.chip input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
-.chip:focus-within{outline:2px solid var(--forest);outline-offset:2px}
-.chip:has(input:checked){background:var(--forest);border-color:var(--forest);color:#fff}
-.chip.radio{padding-left:14px}
-.dot{flex:0 0 16px;width:16px;height:16px;border-radius:999px;border:1.5px solid var(--muted);display:flex;align-items:center;justify-content:center}
-.dot::after{content:"";width:8px;height:8px;border-radius:999px;background:transparent}
-.chip:has(input:checked) .dot{border-color:#fff}
-.chip:has(input:checked) .dot::after{background:#fff}
-.invalid .chip{border-color:#b3261e}
-.send{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;padding-top:4px}
-.status{font-size:14px;line-height:20px;padding:12px 14px;border-radius:8px;background:var(--paper);color:var(--ink);width:100%}
-.status.bad{background:#fbeceb;color:#8c1d18}
-.status[hidden]{display:none}
-.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.done{min-height:480px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:16px;padding:24px 8px}
-.done[hidden]{display:none}
-.done h3{margin-top:8px;font-family:var(--serif);font-weight:400;font-size:40px;line-height:1.05}
-.done h3 em{font-style:italic;color:var(--forest)}
-.done p{max-width:440px;font-size:17px;line-height:27px;color:var(--muted)}
-.again{margin-top:8px;min-height:44px;padding:0;border:0;background:none;font-family:inherit;font-size:15px;font-weight:500;color:var(--forest);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.book{flex:1.6 1 600px;min-width:0;display:flex;flex-direction:column;gap:12px}
+.book-card{background:#fff;border-radius:8px;overflow:hidden}
+.book-card iframe{display:block;width:100%;height:760px;border:0;background:#fff}
+.book-alt{font-size:14px;line-height:20px;color:var(--muted-d)}
+.book-alt a{color:var(--light);font-weight:500}
 
 /* Footer */
 .foot{padding-top:18px;padding-bottom:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 40px}
@@ -342,10 +311,7 @@ textarea.in{height:auto;padding:12px 14px;line-height:24px;resize:vertical}
   .col-l,.enq-l,.faq-l{gap:28px}
   details p{padding-right:0}
   summary{font-size:17px;padding:18px 0}
-  .card{padding:20px}
-  .f2{grid-template-columns:minmax(0,1fr)}
-  .send .btn{width:100%;justify-content:center}
-  .done{min-height:360px}
+  .book-card iframe{height:1040px}
   .end-cta .btn{width:100%;justify-content:center}
   .more{display:none}
   .foot{padding-top:16px;padding-bottom:12px}
@@ -372,7 +338,7 @@ textarea.in{height:auto;padding:12px 14px;line-height:24px;resize:vertical}
         <a href="#process">How it works</a>
         <a href="#faq">FAQ</a>
       </div>
-      <a class="btn btn-sm" href="#enquiry">Send an enquiry</a>
+      <a class="btn btn-sm" href="#book">Book a call</a>
     </nav>
   </div>
 </header>
@@ -392,12 +358,12 @@ textarea.in{height:auto;padding:12px 14px;line-height:24px;resize:vertical}
         <span class="tag">Agency owners</span>
       </div>
       <div class="cta-row">
-        <a class="btn" href="#enquiry">Send an enquiry
+        <a class="btn" href="#book">Book a call
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
         <a class="link" href="#work">See our work</a>
       </div>
-      <p class="small" style="margin-top:16px">Tell us about your videos and we'll reply with a plan. Editing since 2017.</p>
+      <p class="small" style="margin-top:16px">Pick a time that suits you and we'll plan your edits together. Editing since 2017.</p>
     </div>
 
     <div class="reel-panel">
@@ -492,7 +458,7 @@ textarea.in{height:auto;padding:12px 14px;line-height:24px;resize:vertical}
 
     <div class="end-cta">
       <p style="font-size:18px;line-height:28px">Want edits like these for your content?</p>
-      <a class="btn" href="#enquiry">Send an enquiry
+      <a class="btn" href="#book">Book a call
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
     </div>
@@ -523,7 +489,7 @@ textarea.in{height:auto;padding:12px 14px;line-height:24px;resize:vertical}
         <li><b>Monthly insights</b><span>A simple look at what's working and where to focus next month.</span></li>
       </ul>
     </div>
-    <a class="link" href="#enquiry" style="align-self:flex-start">Not sure what you need? Tell us in the enquiry form
+    <a class="link" href="#book" style="align-self:flex-start">Not sure what you need? Talk it through on a call
       <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="#4fb38a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </a>
   </div>
@@ -535,7 +501,7 @@ textarea.in{height:auto;padding:12px 14px;line-height:24px;resize:vertical}
       <div class="head">
         <p class="eyebrow">How it works</p>
         <h2 class="h2" id="process-title">Clear steps, <em>no guesswork.</em></h2>
-        <p class="lead" style="max-width:480px">Here's what happens after you send an enquiry, from the first call to your first edit.</p>
+        <p class="lead" style="max-width:480px">Here's what happens after you book a call, from the first chat to your first edit.</p>
       </div>
       <div class="portal" role="img" aria-label="Example of the Ediflick client portal with projects, their status and a chat">
         <div style="display:flex;align-items:center;justify-content:space-between;gap:12px"><b style="font-size:15px;font-weight:600">Your projects</b><span style="font-size:13px;color:#5b5b57">Client portal</span></div>
@@ -551,7 +517,7 @@ textarea.in{height:auto;padding:12px 14px;line-height:24px;resize:vertical}
       </div>
     </div>
     <ol class="col-r steps">
-      <li><div class="rail"><span class="n">1</span><i></i></div><div class="st-b"><h3>Tell us what you need</h3><p>Fill out the enquiry form, pick the services you're interested in and tell us a little about your content.</p></div></li>
+      <li><div class="rail"><span class="n">1</span><i></i></div><div class="st-b"><h3>Book a call</h3><p>Pick a time that suits you and tell us a little about your content when you book.</p></div></li>
       <li><div class="rail"><span class="n">2</span><i></i></div><div class="st-b"><h3>Meet with us</h3><p>We get on a call to understand your goals, what you record and how often you want to post.</p></div></li>
       <li><div class="rail"><span class="n">3</span><i></i></div><div class="st-b"><h3>Get a package made for you</h3><p>We build a package around your needs, so you only pay for what you use. We start as soon as the first payment is in.</p></div></li>
       <li><div class="rail"><span class="n">4</span><i></i></div><div class="st-b"><h3>Join your client portal</h3><p>We set you up on a shared portal where you can track every project and chat with us in one place.</p></div></li>
@@ -608,12 +574,12 @@ textarea.in{height:auto;padding:12px 14px;line-height:24px;resize:vertical}
       <div class="head">
         <p class="eyebrow">FAQ</p>
         <h2 class="h2" id="faq-title">Questions, <em>answered.</em></h2>
-        <p class="lead">What people usually ask before they send an enquiry.</p>
+        <p class="lead">What people usually ask before they book a call.</p>
       </div>
       <div class="ask">
         <p style="font-size:17px;line-height:24px;font-weight:600">Still have a question?</p>
-        <p style="font-size:15px;line-height:24px;color:#5b5b57">Add it to your enquiry and we'll answer it before or on the call.</p>
-        <a class="link" href="#enquiry" style="align-self:flex-start;font-size:15px;margin-top:4px">Send an enquiry
+        <p style="font-size:15px;line-height:24px;color:#5b5b57">Ask us on the call, or email ask@ediflick.com and we'll answer it.</p>
+        <a class="link" href="#book" style="align-self:flex-start;font-size:15px;margin-top:4px">Book a call
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="#1f6f54" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
       </div>
@@ -621,7 +587,7 @@ textarea.in{height:auto;padding:12px 14px;line-height:24px;resize:vertical}
     <div class="faq-r">
       <details open>
         <summary>How much does it cost?<span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10" stroke="#1f6f54" stroke-width="1.5" stroke-linecap="round"/><path class="pm-v" d="M7 2v10" stroke="#1f6f54" stroke-width="1.5" stroke-linecap="round"/></svg></span></summary>
-        <p>Every client gets a package built around what they need: how many videos, which formats and any add-ons. Send an enquiry, and we'll share a quote after a short call.</p>
+        <p>Every client gets a package built around what they need: how many videos, which formats and any add-ons. Book a call, and we'll share a quote after it.</p>
       </details>
       <details>
         <summary>Who do you work with?<span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10" stroke="#1f6f54" stroke-width="1.5" stroke-linecap="round"/><path class="pm-v" d="M7 2v10" stroke="#1f6f54" stroke-width="1.5" stroke-linecap="round"/></svg></span></summary>
@@ -647,88 +613,27 @@ textarea.in{height:auto;padding:12px 14px;line-height:24px;resize:vertical}
   </div>
 </section>
 
-<section id="enquiry" class="sec dark" aria-labelledby="enquiry-title">
+<section id="book" class="sec dark" aria-labelledby="book-title">
   <div class="wrap two">
     <div class="enq-l">
       <div class="head">
-        <p class="eyebrow">Send an enquiry</p>
-        <h2 class="enq-h" id="enquiry-title">Let's talk about <em>your videos.</em></h2>
-        <p class="lead" style="margin-top:12px">Tell us what you need and we'll come back with next steps and a time for a call.</p>
+        <p class="eyebrow">Book a call</p>
+        <h2 class="enq-h" id="book-title">Let's talk about <em>your videos.</em></h2>
+        <p class="lead" style="margin-top:12px">Pick a time that suits you. We'll go through what you record, what you need and how we can help.</p>
       </div>
       <ul class="checks">
-        <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="#4fb38a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>We read every enquiry ourselves</li>
-        <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="#4fb38a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>You'll get a reply by email with next steps</li>
+        <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="#4fb38a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Times are shown in your own time zone</li>
+        <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="#4fb38a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>You'll get a Google Meet link by email</li>
         <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5l4 4 8-9" stroke="#4fb38a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>No commitment until you approve your package</li>
       </ul>
       <p class="mail">Prefer email? Write to <a href="mailto:ask@ediflick.com">ask@ediflick.com</a></p>
     </div>
 
-    <div class="card">
-      <div id="form-wrap">
-        <form id="enquiry-form" action="https://formsubmit.co/ask@ediflick.com" method="POST" novalidate>
-          <div class="f2">
-            <div class="fld" id="f-name">
-              <label class="lbl" for="name">Full name</label>
-              <input class="in" id="name" name="name" type="text" autocomplete="name" placeholder="Your name" aria-describedby="name-err" required>
-              <p class="err" id="name-err" hidden></p>
-            </div>
-            <div class="fld" id="f-email">
-              <label class="lbl" for="email">Email</label>
-              <input class="in" id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@company.com" aria-describedby="email-err" required>
-              <p class="err" id="email-err" hidden></p>
-            </div>
-          </div>
-
-          <fieldset id="g-role" aria-describedby="role-err">
-            <legend>What best describes you?</legend>
-            <div class="chips">
-              <label class="chip radio"><input type="radio" name="role" value="Consultant"><span class="dot" aria-hidden="true"></span>Consultant</label>
-              <label class="chip radio"><input type="radio" name="role" value="Creator"><span class="dot" aria-hidden="true"></span>Creator</label>
-              <label class="chip radio"><input type="radio" name="role" value="Agency owner"><span class="dot" aria-hidden="true"></span>Agency owner</label>
-              <label class="chip radio"><input type="radio" name="role" value="Something else"><span class="dot" aria-hidden="true"></span>Something else</label>
-            </div>
-            <p class="err" id="role-err" hidden style="margin-top:8px">Choose the one closest to you.</p>
-          </fieldset>
-
-          <fieldset>
-            <legend>What do you need? <span style="font-weight:400;color:#5b5b57">Pick all that apply</span></legend>
-            <div class="chips">
-              <label class="chip"><input type="checkbox" name="services" value="Podcast editing">Podcast editing</label>
-              <label class="chip"><input type="checkbox" name="services" value="YouTube videos">YouTube videos</label>
-              <label class="chip"><input type="checkbox" name="services" value="Reels and shorts">Reels and shorts</label>
-              <label class="chip"><input type="checkbox" name="services" value="Thumbnails">Thumbnails</label>
-              <label class="chip"><input type="checkbox" name="services" value="Content planning">Content planning</label>
-              <label class="chip"><input type="checkbox" name="services" value="Publishing">Publishing</label>
-              <label class="chip"><input type="checkbox" name="services" value="Not sure yet">Not sure yet</label>
-            </div>
-          </fieldset>
-
-          <div class="fld" id="f-brief">
-            <label class="lbl" for="brief">Your brief</label>
-            <textarea class="in" id="brief" name="brief" rows="5" placeholder="e.g. I record a weekly podcast. I need the full episode edited for YouTube, plus 4 reels from each one." aria-describedby="brief-err" required></textarea>
-            <p class="err" id="brief-err" hidden></p>
-          </div>
-
-          <div class="hp" aria-hidden="true"><label for="company-site">Leave this empty</label><input type="text" id="company-site" name="_honey" tabindex="-1" autocomplete="off"></div>
-          <input type="hidden" name="_subject" value="New enquiry from ediflick.com">
-          <input type="hidden" name="_template" value="table">
-
-          <p class="status" id="status" role="status" hidden></p>
-          <div class="send">
-            <button class="btn" type="submit" id="submit">Send enquiry
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-            <span class="small">We only use your details to reply to you.</span>
-          </div>
-        </form>
+    <div class="book">
+      <div class="book-card">
+        <iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ26280hVLOnqfYnhoEW-W_CYmOcAIWJ9gxXPPyI-Wb5YuyEthvAV81fFvxiUDo-gJCBVlZYGswZ?gv=true" title="Book a call with Ediflick" loading="lazy"></iframe>
       </div>
-
-      <div class="done" id="done" hidden tabindex="-1" role="status">
-        <span aria-hidden="true" style="width:56px;height:56px;border-radius:999px;background:#1f6f54;display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 20 20" fill="none"><path d="M4 10.5l4 4 8-9" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <h3>Thanks, <span id="done-name">there</span>. <em>We've got it.</em></h3>
-        <p id="done-text">Your enquiry is in. We'll reply by email with next steps and a time for a call.</p>
-        <button class="again" id="again" type="button">Send another enquiry</button>
-      </div>
+      <p class="book-alt">Calendar not loading? <a href="https://calendar.app.google/AdQ5htPf3DnK5rAJ9" target="_blank" rel="noopener">Open the booking page</a></p>
     </div>
   </div>
 </section>
@@ -771,69 +676,6 @@ textarea.in{height:auto;padding:12px 14px;line-height:24px;resize:vertical}
   var vids=[].slice.call(document.querySelectorAll('video'));
   vids.forEach(function(v){
     v.addEventListener('play',function(){vids.forEach(function(o){if(o!==v&&!o.paused)o.pause();});});
-  });
-
-  /* Enquiry form: sends to ask@ediflick.com through FormSubmit once live on ediflick.com */
-  var form=document.getElementById('enquiry-form');
-  if(!form)return;
-  var LIVE=/(^|\.)ediflick\.com$/.test(location.hostname)||/\.vercel\.app$/.test(location.hostname);
-  var ENDPOINT='https://formsubmit.co/ajax/ask@ediflick.com';
-  var statusEl=document.getElementById('status'),submit=document.getElementById('submit'),submitHTML=submit.innerHTML;
-  var fields={
-    name:{el:document.getElementById('name'),box:document.getElementById('f-name'),err:document.getElementById('name-err')},
-    email:{el:document.getElementById('email'),box:document.getElementById('f-email'),err:document.getElementById('email-err')},
-    brief:{el:document.getElementById('brief'),box:document.getElementById('f-brief'),err:document.getElementById('brief-err')}
-  };
-  function showStatus(kind,msg){statusEl.className='status '+kind;statusEl.textContent=msg;statusEl.hidden=false;}
-  function setErr(key,msg){
-    var f=fields[key];
-    if(msg){f.err.textContent=msg;f.err.hidden=false;f.box.classList.add('invalid');f.el.setAttribute('aria-invalid','true');}
-    else{f.err.textContent='';f.err.hidden=true;f.box.classList.remove('invalid');f.el.removeAttribute('aria-invalid');}
-  }
-  function setRoleErr(on){document.getElementById('g-role').classList.toggle('invalid',on);document.getElementById('role-err').hidden=!on;}
-  Object.keys(fields).forEach(function(k){fields[k].el.addEventListener('input',function(){setErr(k,'');});});
-  [].forEach.call(form.querySelectorAll('input[name=role]'),function(r){r.addEventListener('change',function(){setRoleErr(false);});});
-
-  form.addEventListener('submit',function(e){
-    e.preventDefault();
-    var name=fields.name.el.value.trim(),email=fields.email.el.value.trim(),brief=fields.brief.el.value.trim();
-    var roleEl=form.querySelector('input[name=role]:checked'),role=roleEl?roleEl.value:'';
-    var services=[].map.call(form.querySelectorAll('input[name=services]:checked'),function(c){return c.value;});
-    var first=null;
-    if(name.length<2){setErr('name','Enter your full name.');first=first||fields.name.el;}
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){setErr('email',email?'Enter a valid email, like you@company.com.':'Enter your email.');first=first||fields.email.el;}
-    if(!role){setRoleErr(true);first=first||form.querySelector('input[name=role]');}
-    if(brief.length<10){setErr('brief',brief?'Add a little more detail so we know what you need.':'Tell us briefly what you need.');first=first||fields.brief.el;}
-    if(first){first.focus();return;}
-    if(document.getElementById('company-site').value){return;}
-    if(!LIVE){showStatus('note','Preview only, so nothing was sent. On ediflick.com this enquiry goes straight to ask@ediflick.com.');return;}
-
-    submit.disabled=true;submit.setAttribute('aria-busy','true');submit.textContent='Sending…';
-    statusEl.hidden=true;
-    fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({
-      name:name,email:email,role:role,
-      services:services.length?services.join(', '):'Not specified',
-      brief:brief,
-      _subject:'New enquiry from ediflick.com: '+name+' ('+role+')',_replyto:email,_template:'table',_captcha:'false'
-    })}).then(function(r){return r.json().catch(function(){return {};}).then(function(d){return {ok:r.ok,d:d};});})
-    .then(function(res){
-      if(res.ok&&(res.d.success===true||res.d.success==='true')){
-        document.getElementById('form-wrap').hidden=true;
-        document.getElementById('done-name').textContent=name.split(/\s+/)[0];
-        document.getElementById('done-text').textContent="Your enquiry is in. We'll reply to "+email+' with next steps and a time for a call.';
-        var d=document.getElementById('done');d.hidden=false;d.focus();
-      }else{throw new Error('send');}
-    }).catch(function(){
-      showStatus('bad',"Your enquiry didn't go through. Try again, or email us at ask@ediflick.com.");
-    }).then(function(){
-      submit.disabled=false;submit.removeAttribute('aria-busy');submit.innerHTML=submitHTML;
-    });
-  });
-
-  document.getElementById('again').addEventListener('click',function(){
-    form.reset();statusEl.hidden=true;
-    document.getElementById('done').hidden=true;document.getElementById('form-wrap').hidden=false;
-    fields.name.el.focus();
   });
 })();
 </script>
